@@ -21,7 +21,7 @@
 
 package me.asone.boathandsfree;
 
-//? fabric {
+//? if fabric {
 import net.fabricmc.api.ModInitializer;
 //?} elif forge {
 /*import net.minecraftforge.fml.common.Mod;
@@ -29,17 +29,17 @@ import net.fabricmc.api.ModInitializer;
 /*import net.neoforged.fml.common.Mod;
 *///?}
 
-//? forgelike {
+//? if forgelike {
 /*@Mod(BoatHandsFree.MOD_ID)
 *///?}
 public class BoatHandsFree
-		//? fabric {
+		//? if fabric {
 		implements ModInitializer
 		//?}
 {
 	public static final String MOD_ID = "boathandsfree";
 
-	//? fabric {
+	//? if fabric {
 	@Override
 	public void onInitialize() {
 	}
